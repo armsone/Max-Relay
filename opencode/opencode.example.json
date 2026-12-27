@@ -1,0 +1,51 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "maxrelay/aeb7984d146a2b19ff9c4e54",
+  "providers": {
+    "maxrelay": {
+      "name": "릴레이 맥스",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://hanstree.synology.me:8443/max-relay/v1",
+        "includeUsage": false
+      },
+      "models": {
+        "aeb7984d146a2b19ff9c4e54": {
+          "name": "Qwen4 35B 안정화",
+          "limit": {
+            "context": 65536,
+            "output": 0
+          },
+          "capabilities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ],
+            "tools": false
+          }
+        },
+        "f8a93f4333541630999eb882": {
+          "name": "Qwen4 35B 기본판",
+          "limit": {
+            "context": 65536,
+            "output": 0
+          },
+          "capabilities": {
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ],
+            "tools": false
+          }
+        }
+      }
+    }
+  },
+  "plugins": [
+    "./plugins/max-relay-chat"
+  ]
+}
