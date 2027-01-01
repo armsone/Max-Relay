@@ -23,7 +23,7 @@
             "output": [
               "text"
             ],
-            "tools": false
+            "tools": true
           }
         },
         "f8a93f4333541630999eb882": {
@@ -39,7 +39,7 @@
             "output": [
               "text"
             ],
-            "tools": false
+            "tools": true
           }
         }
       }
